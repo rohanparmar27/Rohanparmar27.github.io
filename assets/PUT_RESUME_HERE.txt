@@ -1,0 +1,3 @@
+Put your resume in this folder and name it exactly:  resume.pdf
+(Optional) Put your photo here and name it:  profile.jpg
+You can delete this text file after that.
