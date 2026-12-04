@@ -65,23 +65,22 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Real-time E-commerce Pipeline**](https://github.com/YOUR_GITHUB_USERNAME/PROJECT_REPO_1) | Streams order events and lands clean tables for dashboards | Kafka · Spark · PostgreSQL · Docker |
-| [**Airflow ETL for Public Data**](https://github.com/YOUR_GITHUB_USERNAME/PROJECT_REPO_2) | Daily DAG: extract → validate → model with dbt → warehouse | Airflow · dbt · BigQuery |
-| [**Customer Churn Prediction**](https://github.com/YOUR_GITHUB_USERNAME/PROJECT_REPO_3) | EDA, feature engineering and a tuned churn model | pandas · scikit-learn · XGBoost |
-| [**Image Classifier with CNN**](https://github.com/YOUR_GITHUB_USERNAME/PROJECT_REPO_4) | Transfer-learning image classifier with a small web app | PyTorch · Streamlit |
+| [**Real-time E-commerce Pipeline**](https://github.com/rohankumar_parmar/PROJECT_REPO_1) | Streams order events and lands clean tables for dashboards | Kafka · Spark · PostgreSQL · Docker |
+| [**Airflow ETL for Public Data**](https://github.com/rohankumar_parmar/PROJECT_REPO_2) | Daily DAG: extract → validate → model with dbt → warehouse | Airflow · dbt · BigQuery |
+| [**Customer Churn Prediction**](https://github.com/rohankumar_parmar/PROJECT_REPO_3) | EDA, feature engineering and a tuned churn model | pandas · scikit-learn · XGBoost |
+| [**Image Classifier with CNN**](https://github.com/rohankumar_parmar/PROJECT_REPO_4) | Transfer-learning image classifier with a small web app | PyTorch · Streamlit |
 
-> 📌 Tip: also **pin** these repos on your profile (Customize your pins).
 
 ---
 
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rohankumar_parmar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohankumar_parmar&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=rohankumar_parmar&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
