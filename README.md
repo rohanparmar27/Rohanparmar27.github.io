@@ -7,7 +7,7 @@
   <a href="https://rohanparmar27.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/rohan-parmar-msc-tu-clausthal"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:rohankumar.parmar@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=4f46e5&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=rohanparmar27&color=4f46e5&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
@@ -65,10 +65,10 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Real-time E-commerce Pipeline**](https://github.com/Rohanparmar27/PROJECT_REPO_1) | Streams order events and lands clean tables for dashboards | Kafka · Spark · PostgreSQL · Docker |
-| [**Airflow ETL for Public Data**](https://github.com/Rohanparmar27/PROJECT_REPO_2) | Daily DAG: extract → validate → model with dbt → warehouse | Airflow · dbt · BigQuery |
-| [**Customer Churn Prediction**](https://github.com/Rohanparmar27/PROJECT_REPO_3) | EDA, feature engineering and a tuned churn model | pandas · scikit-learn · XGBoost |
-| [**Image Classifier with CNN**](https://github.com/Rohanparmar27/PROJECT_REPO_4) | Transfer-learning image classifier with a small web app | PyTorch · Streamlit |
+| [**Real-time E-commerce Pipeline**](https://github.com/rohanparmar27/Real-time-E-commerce-Pipeline) | Streams order events and lands clean tables for dashboards | Kafka · Spark · PostgreSQL · Docker |
+| [**Identification and clustering of failed test cases during tests of automotive software systems**](https://github.com/rohanparmar27/Identification-and-clustering-of-failed-test-cases-during-tests-of-automotive-software-systems) | Data: extract → validate → model with Autoencoder CNN and Kßmeans Clustering → Validate| Testing | Evalution
+| [**Customer Churn Prediction**](https://github.com/rohanparmar27/customer-churn-prediction) | EDA, feature engineering and a tuned churn model | pandas · scikit-learn · XGBoost |
+| [**Image Classifier with CNN**](https://github.com/rohanparmar27/image-classifier-cnn) | Transfer-learning image classifier with a small web app | PyTorch · Streamlit |
 
 
 ---
