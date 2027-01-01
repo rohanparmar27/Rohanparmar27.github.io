@@ -66,7 +66,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | [**Real-time E-commerce Pipeline**](https://github.com/rohanparmar27/Real-time-E-commerce-Pipeline) | Streams order events and lands clean tables for dashboards | Kafka · Spark · PostgreSQL · Docker |
-| [**Identification and clustering of failed test cases during tests of automotive software systems**](https://github.com/rohanparmar27/Identification-and-clustering-of-failed-test-cases-during-tests-of-automotive-software-systems) | Data: extract → validate → model with Autoencoder CNN and Kßmeans Clustering → Validate| Testing | Evalution
+| [**Identification and clustering of failed test cases during tests of automotive software systems**](https://github.com/rohanparmar27/Identification-and-clustering-of-failed-test-cases-during-tests-of-automotive-software-systems) | Data: extract → validate → model with Autoencoder CNN and Kßmeans Clustering → Evaluate| Pandas, Scitlearn, Matlab, Dspace, Jupyeter Notebook | 
 | [**Customer Churn Prediction**](https://github.com/rohanparmar27/customer-churn-prediction) | EDA, feature engineering and a tuned churn model | pandas · scikit-learn · XGBoost |
 | [**Image Classifier with CNN**](https://github.com/rohanparmar27/image-classifier-cnn) | Transfer-learning image classifier with a small web app | PyTorch · Streamlit |
 
